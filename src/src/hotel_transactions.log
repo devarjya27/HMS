@@ -1,0 +1,19 @@
+[2026/04/01 22:38:17] Added room 102 (Type: Deluxe)
+[2026/04/01 22:38:38] Room 102 booked for Sam
+[2026/04/01 22:38:47] Room 102 checked out by Sam
+[2026/04/01 22:45:51] Room 102 booked for hii
+[2026/04/01 22:46:42] Added room 101 (Type: Standard)
+[2026/04/01 22:47:00] Room 101 booked for ann
+[2026/04/01 22:47:07] Room 101 checked out by ann
+[2026/04/02 14:11:22] Deleted room 101 (Type: Standard)
+[2026/04/02 14:11:44] Room 102 checked out by hii
+[2026/04/02 14:11:48] Deleted room 102 (Type: Deluxe)
+[2026/04/02 15:56:34] Added room 102 (Type: Standard)
+[2026/04/02 15:57:38] Added room 13 (Type: Standard)
+[2026/04/02 15:57:57] Room 102 booked for rty
+[2026/04/02 15:58:06] Room 102 checked out by rty
+[2026/04/02 15:58:18] Deleted room 13 (Type: Standard)
+[2026/04/02 16:04:01] Added room 500 (Type: Deluxe)
+[2026/04/02 16:04:12] Room 500 booked for george
+[2026/04/02 16:04:39] Added room 604 (Type: Standard)
+[2026/04/02 16:04:51] Room 604 booked for geooe

@@ -1,0 +1,43 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+repositories {
+    mavenCentral()
+}
+
+sourceCompatibility = 1.8
+targetCompatibility = 1.8
+
+dependencies {
+    implementation fileTree(dir: 'libs/javafx', include: ['*.jar'])
+}
+
+sourceSets {
+    main {
+        java {
+            srcDirs = ['main/java']
+        }
+        resources {
+            srcDirs = ['main/resources']
+        }
+    }
+}
+
+mainClassName = 'com.hotel.ui.MainApp'
+
+applicationDefaultJvmArgs = [
+    '--module-path', files(fileTree(dir: 'libs/javafx', include: ['javafx-*-linux.jar'])).asPath,
+    '--add-modules', 'javafx.controls'
+]
+
+tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+}
+
+jar {
+    manifest {
+        attributes 'Main-Class': mainClassName
+    }
+}
